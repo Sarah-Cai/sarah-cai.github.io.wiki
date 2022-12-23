@@ -5,5 +5,5 @@
 1. [LiquidBase 简介](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/Flyway,-Liquidbase,-Bytebase%E7%AD%89%E6%95%B0%E6%8D%AE%E5%BA%93%E5%8D%8F%E5%90%8C-%E8%BF%81%E7%A7%BB%E5%B7%A5%E5%85%B7)
 
 ### 其他技术
-1.[建立本地和github的信任](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/%E9%85%8D%E7%BD%AEgithub-ssh-key)
-1.[Git wiki中添加图片](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/%E5%9C%A8github%E7%9A%84wiki%E4%B8%AD%E6%B7%BB%E5%8A%A0%E6%96%B0%E7%9A%84%E5%9B%BE%E7%89%87%E7%9A%84%E6%96%B9%E6%B3%95)
+1. [建立本地和github的信任](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/%E9%85%8D%E7%BD%AEgithub-ssh-key)
+1. [Git wiki中添加图片](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/%E5%9C%A8github%E7%9A%84wiki%E4%B8%AD%E6%B7%BB%E5%8A%A0%E6%96%B0%E7%9A%84%E5%9B%BE%E7%89%87%E7%9A%84%E6%96%B9%E6%B3%95)
