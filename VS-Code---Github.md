@@ -25,4 +25,6 @@
    1. 推送至远程仓库，查看合并是否成功
 1. 另外也可以在远程github中 create不同分支间的pull request. 达到同步分支的目的.
    
-
+### VS Code Git提交修改历史记录查看
+需要安装Git History拓展    
+安装好后, 右击文件, 选择 `Git: View File History` 或 `open timeline`
