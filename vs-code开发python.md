@@ -1,1 +1,2 @@
-[vs code开发python](https://zhuanlan.zhihu.com/p/92733726)
+* [vs code开发python](https://zhuanlan.zhihu.com/p/92733726)
+* Python 有一个著名的 Python 代码风格指南，称为 PEP 8，它使我们的代码易于阅读和理解。我们可以在 Python 官方网站上查看该风格指南 [https://www.python.org/dev/peps/pep-0008/](https://www.python.org/dev/peps/pep-0008/)
