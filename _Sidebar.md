@@ -1,6 +1,6 @@
 ### Python
 1. [VS Code作为Python开发环境搭建](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/VS-Code%E5%BC%80%E5%8F%91python--%E7%8E%AF%E5%A2%83setup)
-1. [VS Code和Github交互]()
+1. [VS Code和Github交互](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/VS-Code---Github)
 
 ### 数据库技术
 1. [LiquidBase 简介](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/Flyway,-Liquidbase,-Bytebase%E7%AD%89%E6%95%B0%E6%8D%AE%E5%BA%93%E5%8D%8F%E5%90%8C-%E8%BF%81%E7%A7%BB%E5%B7%A5%E5%85%B7)
