@@ -22,3 +22,4 @@
       * 更新包: `conda update XXX`
       * 删除包: `conda remove XXX`
       * 安装到指定环境: `conda install -n myenv XXX`
+### PaddleOCR 快速开始. [link here](https://github.com/PaddlePaddle/PaddleOCR/blob/release/2.6/doc/doc_ch/quickstart.md)
