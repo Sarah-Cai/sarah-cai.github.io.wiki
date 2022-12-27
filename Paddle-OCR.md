@@ -1,6 +1,7 @@
 ### [安装](https://github.com/PaddlePaddle/PaddleOCR/tree/release/2.6/doc/install/mac)
 ### 安装和使用Anaconda: 
    1. 下载安装文件 [link here](https://www.anaconda.com/products/distribution) 按图形界面提示安装
+   2. paddle安装python环境文档: [link here](https://github.com/PaddlePaddle/PaddleOCR/blob/release/2.6/doc/doc_ch/environment.md#1.2)
    1. Conda常用的命令   
       * 查看conda版本: `conda --version`
       * 更新conda版本: `conda update conda`
