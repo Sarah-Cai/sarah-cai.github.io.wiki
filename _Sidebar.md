@@ -16,3 +16,4 @@
 1. [上传本地文件到github](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/%E4%BD%BF%E7%94%A8git%E5%91%BD%E4%BB%A4%E4%B8%8A%E4%BC%A0%E6%9C%AC%E5%9C%B0%E6%9B%B4%E6%96%B0%E6%96%87%E4%BB%B6%E5%88%B0Github)
 1. [Git wiki中添加图片](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/%E5%9C%A8github%E7%9A%84wiki%E4%B8%AD%E6%B7%BB%E5%8A%A0%E6%96%B0%E7%9A%84%E5%9B%BE%E7%89%87%E7%9A%84%E6%96%B9%E6%B3%95)
 1. [Linux常用命令](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/Linux%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4)
+1. [Github + Jekyll site](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/Jekyll)
