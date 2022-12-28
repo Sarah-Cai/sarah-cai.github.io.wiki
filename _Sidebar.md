@@ -7,7 +7,7 @@
 
 ### 视觉分析
 1. [Paddle OCR快速开始](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/PaddleOCR-quickstart)
-1. [Paddle 文字识别]()
+1. [Paddle 文字识别](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/PaddleOCR-recognition)
 
 
 ### 其他技术
