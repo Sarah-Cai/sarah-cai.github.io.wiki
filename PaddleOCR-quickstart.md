@@ -1,3 +1,4 @@
+## Paddle OCR快速开始
 参考文档: [link](https://github.com/PaddlePaddle/PaddleOCR/blob/release/2.6/doc/doc_ch/quickstart.md)    
 查看 CUDA 版本：`cat /usr/local/cuda/version.txt`
 查看CUDNN 版本: `cat /usr/local/cuda/include/cudnn_version.h | grep CUDNN_MAJOR -A 2  `
