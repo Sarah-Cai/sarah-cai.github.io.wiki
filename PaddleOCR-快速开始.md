@@ -21,8 +21,9 @@ I run it on paddlepaddle-gpu==2.3.0, cuda: 10.2, cudnn 7.6. May be you can try t
 **原因分析**: https://mirror.baidu.com/pypi/simple 网站被公司屏蔽   
 **解决办法**: `pip install paddlepaddle-gpu` 
 
-### 安装PaddleOCR whl包
-**安装命令:** `pip install "paddleocr>=2.0.1"` # 推荐使用2.0.1+版本
+### 安装PaddleOCR whl包 
+**安装命令:** `pip install "paddleocr>=2.0.1"` # 推荐使用2.0.1+版本   
+安装paddleocr后可以在任何目录下调用paddleocr 命令。 
 
 ## 便捷使用
 ### 命令行使用.
@@ -88,3 +89,7 @@ I run it on paddlepaddle-gpu==2.3.0, cuda: 10.2, cudnn 7.6. May be you can try t
 `pip uninstall numpy `   
 `pip install -U numpy `  
 
+**临时解决方案**: 把paddlepaddle 换成cpu版本   
+paddlepaddle-gpu      2.3.1.post112 (不work, 推测是与python版本不兼容)   
+paddlepaddle          2.4.1 (临时方案)   
+ 
