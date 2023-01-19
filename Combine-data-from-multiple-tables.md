@@ -8,6 +8,10 @@
 * `air_quality = pd.merge(air_quality, air_quality_parameters, how='left', left_on='parameter', right_on='id')`
   * Compared to the previous example, there is no common column name. However, the parameter column in the air_quality table and the id column in the air_quality_parameters_name both provide the measured variable in a common format. The `left_on` and `right_on` arguments are used here (instead of just `on`) to make the link between the two tables.
   * pandas supports also `inner`, `outer`, and `right` joins. More information on join/merge of tables is provided in the user guide section on [database style merging of tables](https://pandas.pydata.org/docs/user_guide/merging.html#merging-join). Or have a look at the [comparison with SQL](https://pandas.pydata.org/docs/getting_started/comparison/comparison_with_sql.html#compare-with-sql-join) page.
+### Join multiple tables - reduce
+> `from functools import reduce`   
+> `fd_dfs = [df0, df1,df2, df3, df4,df5]`   
+> `fd_merge = reduce(lambda left, right: pd.merge(left, right, on = 'utlevel30', how = 'left'), fd_dfs)`   
 
 ### REMEMBER
 * Multiple tables can be concatenated both column-wise and row-wise using the concat function.
