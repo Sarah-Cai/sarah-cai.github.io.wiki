@@ -51,4 +51,6 @@ Python 扩展提供了基本的重构功能，例如重命名符号、提取方�
 
 它将创建一个新的 Jupyter Notebook，可以在 VS Code 中简单地创建 markdown 和代码单元
 
+### 常用命令
+选择python interpreter: `fn+f1`
 
