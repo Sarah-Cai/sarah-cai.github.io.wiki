@@ -4,7 +4,7 @@
 1. [选择DataFrame部分数据](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/Select-a-subset-of-a-Dataframe)
 1. [Combine data from multiple tables](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/Combine-data-from-multiple-tables)
 1. [Group-by](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/Group-by:-split-apply-combine)
-1. [DF删除内容]()
+1. [DF删除内容](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/Dataframe%E5%88%A0%E9%99%A4%E9%83%A8%E5%88%86%E5%86%85%E5%AE%B9)
 
 ### 数据库技术
 1. [LiquidBase 简介](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/Flyway,-Liquidbase,-Bytebase%E7%AD%89%E6%95%B0%E6%8D%AE%E5%BA%93%E5%8D%8F%E5%90%8C-%E8%BF%81%E7%A7%BB%E5%B7%A5%E5%85%B7)
