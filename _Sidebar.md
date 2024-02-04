@@ -14,6 +14,8 @@
 1. [Paddle OCR快速开始](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/PaddleOCR-quickstart)
 1. [Paddle 文字识别](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/PaddleOCR-recognition)
 
+### 架构建模
+1. [用例关系](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/Use-case%E5%85%B3%E7%B3%BB)
 
 ### 其他技术
 1. [建立本地和github的信任](https://github.com/Sarah-Cai/sarah-cai.github.io/wiki/%E9%85%8D%E7%BD%AEgithub-ssh-key)
